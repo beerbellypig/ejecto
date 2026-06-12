@@ -9,17 +9,17 @@ volumes, and convenient remount controls.
 
 ## Download
 
-Download the latest macOS disk image from
+Download the latest macOS release archive from
 [GitHub Releases](https://github.com/beerbellypig/ejecto/releases/latest).
 
-Ejecto requires macOS. Release disk images are signed and notarized for
+Ejecto requires macOS. Release builds are signed and notarized for
 distribution outside the Mac App Store.
 
 ## Install
 
-1. Download the latest `.dmg` from GitHub Releases.
-2. Open the disk image and install Ejecto.
-3. Launch Ejecto.
+1. Download and open the latest `.zip` from GitHub Releases.
+2. Move Ejecto to Applications.
+3. Launch Ejecto from Applications.
 4. Approve its helper under **System Settings > General > Login Items &
    Extensions** when prompted.
 
